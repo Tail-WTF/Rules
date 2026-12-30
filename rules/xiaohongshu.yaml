@@ -11,8 +11,10 @@ xiaohongshu.com: &main
       allowedParams: []
       sanitizePath: true
 www.xiaohongshu.com: *main
+www.rednote.com: *main
 
 xhslink.com: &short_link
   expand:
     - pattern: ^\/.+
 xhslink.cn: *short_link
+r.rednote.com: *short_link
